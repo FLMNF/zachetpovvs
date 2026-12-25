@@ -1,5 +1,6 @@
 # zachetpovvs
 # БИЛЕТ № 1. Консольный калькулятор
+Спирин Виктор/Группа 9/1 - РПО - 26/2
 
 **Задача.** Добавьте в репозиторий функцию `calc(a, b, op)`, которая выполняет `+`, `-`, `*`, `/` и возвращает результат. Деление на ноль возвращает строку `"Ошибка: деление на ноль"`.
 
@@ -23,13 +24,13 @@
 
 | № | Шаг цикла | Где выполнять | Отметка | Ссылка / данные |
 |---|---|---|---|---|
-| **1** | Создать issue с заголовком задачи, назначить Assignee = себя, метка `enhancement` | Issues на GitHub → New issue | ☑ | выпуск № `1` |
-| **2** | Перенести карточку issue в колонку `In Progress` на доске Projects | GitHub → Projects (Board) | ☑ | — |
-| **3** | Создать ветку `feature/calc` из `main` (клик по имени ветки внизу VS Code → Create new branch) | VS Code | ☑ | имя ветки: `feature/calc` |
-| **4** | Написать `calc.py` с функцией `calc(a, b, op)` и проверить вызовом `print(calc(10, 0, "/"))` | VS Code (редактор + Выполнить ▶) | ☑ | имя файла: `calc.py` |
-| **5** | Stage (`+`), Commit (`✓` с сообщением «feat: add calc»), Publish Branch | VS Code → Source Control | ☑ | `6222863` / `feat: add calc` |
-| **6** | На GitHub открыть Pull Request, в описании указать Closes #1| GitHub → Compare & pull request | ☑ | PR №2 (https://github.com/FLMNF/zachetpovvs/pull/2) |
-| **7** | Ревью: оставить комментарий, Review changes → Approve, затем Merge pull request | GitHub → PR | ☑ | Кто одобрил: `FLMNF` |
-| **8** | Перенести карточку в `Done`; в VS Code переключиться на `main`, Sync Changes | Projects на GitHub + VS Code | ☑ | — |
+| **1** | Создать issue с заголовком задачи, назначить Assignee = себя, метка `enhancement` | Issues на GitHub → New issue | выполнено | выпуск № `1` |
+| **2** | Перенести карточку issue в колонку `In Progress` на доске Projects | GitHub → Projects (Board) | выполнено | — |
+| **3** | Создать ветку `feature/calc` из `main` (клик по имени ветки внизу VS Code → Create new branch) | VS Code | выполнено | имя ветки: `feature/calc` |
+| **4** | Написать `calc.py` с функцией `calc(a, b, op)` и проверить вызовом `print(calc(10, 0, "/"))` | VS Code (редактор + Выполнить ▶) | выполнено | имя файла: `calc.py` |
+| **5** | Stage (`+`), Commit (`✓` с сообщением «feat: add calc»), Publish Branch | VS Code → Source Control | выполнено | `6222863` / `feat: add calc` |
+| **6** | На GitHub открыть Pull Request, в описании указать Closes #1| GitHub → Compare & pull request | выполнено | PR №2 (https://github.com/FLMNF/zachetpovvs/pull/2) |
+| **7** | Ревью: оставить комментарий, Review changes → Approve, затем Merge pull request | GitHub → PR | выполнено | Кто одобрил: `FLMNF` |
+| **8** | Перенести карточку в `Done`; в VS Code переключиться на `main`, Sync Changes | Projects на GitHub + VS Code | выполнено | — |
 
 **Контрольный вопрос после merge:** Файл calc.pyс функциейcalc(a, b, op)присутствует в веткеmain (https://github.com/FLMNF/zachetpovvs/blob/main/calc.py).
