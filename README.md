@@ -27,7 +27,7 @@
 | **1** | Создать issue с заголовком задачи, назначить Assignee = себя, метка `enhancement` | Issues на GitHub → New issue | выполнено | выпуск № `1` |
 | **2** | Перенести карточку issue в колонку `In Progress` на доске Projects | GitHub → Projects (Board) | выполнено | — |
 | **3** | Создать ветку `feature/calc` из `main` (клик по имени ветки внизу VS Code → Create new branch) | VS Code | выполнено | имя ветки: `feature/calc` |
-| **4** | Написать `calc.py` с функцией `calc(a, b, op)` и проверить вызовом `print(calc(10, 0, "/"))` | VS Code (редактор + Выполнить ▶) | выполнено | имя файла: `calc.py` |
+| **4** | Написать `calc.py` с функцией `calc(a, b, op)` и проверить вызовом `print(calc(10, 0, "/"))` | VS Code (редактор + Выполнить (RUN) | выполнено | имя файла: `calc.py` |
 | **5** | Stage (`+`), Commit (`✓` с сообщением «feat: add calc»), Publish Branch | VS Code → Source Control | выполнено | `6222863` / `feat: add calc` |
 | **6** | На GitHub открыть Pull Request, в описании указать Closes #1| GitHub → Compare & pull request | выполнено | PR №2 (https://github.com/FLMNF/zachetpovvs/pull/2) |
 | **7** | Ревью: оставить комментарий, Review changes → Approve, затем Merge pull request | GitHub → PR | выполнено | Кто одобрил: `FLMNF` |
